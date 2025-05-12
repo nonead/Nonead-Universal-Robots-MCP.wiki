@@ -536,7 +536,7 @@ Here are some example tasks you can instruct the LLM to execute:
 ## 6. Technical Architecture  
 
 MCP adopts a client-server architecture, enabling standardized communication between models and external resources.
-![pic alt](./images/MCP.svg "mcp")
+![pic alt](https://github.com/nonead/nUR_MCP_SERVER/raw/main/images/MCP.svg "mcp")
 ### Client-Server Model  
 The MCP architecture consists of the following core components:  
 
@@ -574,7 +574,7 @@ MCP uses **JSON-RPC 2.0** as its foundational communication protocol, supporting
 MCP supports multiple transport mechanisms, including:  
 - **Standard Input/Output (Stdio)**: Suitable for local servers, enabling inter-process communication.  
 - **Server-Sent Events (SSE)**: An HTTP-based transport mechanism for remote servers.  
-![pic alt](./images/p.svg "mcp_json-RPC2.0")  
+![pic alt](https://github.com/nonead/nUR_MCP_SERVER/raw/main/images/p.svg "mcp_json-RPC2.0")  
 **Requests**: Messages initiating operations sent from client to server or vice versa.  
 **Responses**: Replies to requests containing either results or error information.  
 **Notifications**: One-way messages requiring no response, typically used for event notifications.  
@@ -612,7 +612,7 @@ MCP's modular design delivers exceptional extensibility:
 **Gitee**: <https://gitee.com/nonead/nUR_MCP_SERVER>  
 **Official Website**: <https://www.nonead.com>  
 
-<img src="./images/QR.gif" alt="Contact: Nonead Tech WeChat" width="200">  
+<img src="https://github.com/nonead/nUR_MCP_SERVER/raw/main/images/QR.gif" alt="Contact: Nonead Tech WeChat" width="200">  
 
 ## 8. Differences Between nUR MCP Server and Other MCP Servers  
 
